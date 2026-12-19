@@ -8,7 +8,7 @@ require (
 )
 
 require (
-	fiatjaf.com/nostr v0.0.0-20260314085316-2cec1c943486
+	fiatjaf.com/nostr v0.0.0-20261218234439-c102cd5491ff
 	github.com/romsar/gonertia/v2 v2.1.1
 	github.com/rs/zerolog v1.34.0
 )
